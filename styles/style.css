@@ -131,6 +131,7 @@ body {
 }
 
 .ports .ports-container li {
+    transition: all 0.25s ease-in-out;
     display: block;
     position: relative;
     padding: 20px;
@@ -138,6 +139,10 @@ body {
     text-transform: capitalize;
     border-radius: 5px;
     font-size: 1.5em;
+}
+
+.ports .ports-container li:hover {
+    background-color: var(--surface1);
 }
 
 .ports-container li a {
@@ -152,6 +157,10 @@ body {
 .ports .ports-container li ul {
     display: flex;
     font-size: 0.5em;
+}
+
+.ports .ports-container li ul li {
+    background: transparent;
 }
 
 /*
