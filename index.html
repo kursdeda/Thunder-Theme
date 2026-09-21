@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThunderTheme</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <div class="intro">
+        <div class="content floating">
+            <img src="res/logo.png" alt="logo">
+            <div class="text">
+                <h1>ThunderTheme</h1>
+                <h2>Just a dark theme, nothing more</h2>
+                <div class="buttons">
+                    <button>Theme Colors</button>
+                    <button>Supported Ports</button>
+                    <p>By KursDeda</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h1 style="padding: 2em;">Colors</h1>
+    <div class="colors" id="table">
+    </div>
+
+    <footer>
+        Copyright © ThunderTheme 2026
+    </footer>
+</body>
+
+<script>
+
+    async function copyText(text) {
+        try {
+            if (navigator.clipboard && window.isSecureContext) {
+                await navigator.clipboard.writeText(text);
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+            }
+            return true;
+        } catch (err) {
+            console.error('copy failed:', err);
+            return false;
+        }
+    }
+
+    document.getElementById('table').addEventListener('click', async (e) => {
+        if (e.target.tagName === 'TD') {
+            const ok = await copyText(e.target.textContent);
+            if (ok) console.log('Copied!');
+        }
+    });
+
+    fetch('data/table.html')
+        .then(res => res.text())
+        .then(html => {
+            document.getElementById('table').innerHTML = html;
+        })
+        .catch(err => console.error(err));
+</script>
+
+</html>

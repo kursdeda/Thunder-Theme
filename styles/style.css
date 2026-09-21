@@ -1,0 +1,124 @@
+@import url(colors.css);
+@import url(animations.css);
+
+@font-face {
+    font-family: 'JetBrains';
+    src: url(/res/JetBrainsMonoNL-Regular.ttf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'JetBrains';
+    overflow-x: hidden;
+}
+
+body {
+    background: linear-gradient(135deg, var(--base) 50%, var(--darkest));
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*
+ * INTRO
+ */
+
+.intro {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    justify-content: center;
+    user-select: none;
+}
+
+.intro .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro .content .text {
+    text-align: left;
+    font-size: 2em;
+
+    h2 {
+        color: var(--subtext0);
+    }
+}
+
+.intro .content img {
+    width: 15%;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.intro .content .text .buttons > * {
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 0.5em;
+    font-size: 0.5em;
+    color: var(--text);
+    font-weight: 600;
+    transition: all 0.5s ease-in-out;
+    display: inline-flex;
+    vertical-align: middle;
+}
+
+.intro .content .text .buttons button {
+    background: var(--overlay0);
+}
+
+.intro .content .text .buttons button:hover {
+    transform: scale(1.05);
+    background: var(--blue0);
+}
+
+/*
+ * COLORS
+ */
+
+.colors {
+    width: 100%;
+    display: flex;
+    gap: 2.5%;
+    align-items: center;
+    justify-content: center;
+}
+
+.colors .swatch {
+    display: inline-block;
+    width: 100%;
+    height: 20px;
+    border: 1px solid var(--overlay0);
+    border-radius: 10px;
+    vertical-align: middle;
+}
+
+.colors table {
+    border-radius: 10px;
+    width: 45%;
+    background: var(--surface0);
+
+    th,
+    td {
+        padding: 20px;
+        font-size: 1.3em;
+    }
+}
+
+/*
+ * FOOTER
+ */
+
+footer {
+    padding: 3em;
+    font-size: 1.2em;
+}

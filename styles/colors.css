@@ -1,0 +1,26 @@
+:root {
+    --darkest: #0A0A15;
+    --mantle: #10101A;
+    --base: #15151A;
+
+    --surface0: #1a1a20;
+    --surface1: #202025;
+    --surface2: #25252A;
+
+    --overlay0: #2A2A35;
+    --overlay1: #30303A;
+    --overlay2: #353540;
+
+    --subtext0: #C0C0E0;
+    --subtext1: #D0D0E0;
+    --text: #E5E5F0;
+
+    --blue0: #4A47ED;
+    --blue1: #5475F7;
+
+    --green0: #28a064;
+    --green1: #3aa173;
+
+    --red0: #af3e59;
+    --red1: #b5476f;
+}
