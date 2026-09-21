@@ -7,6 +7,7 @@
     margin: 0;
     font-family: "JetBrains Mono", monospace;
     overflow-x: hidden;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -54,10 +55,10 @@ body {
     -webkit-user-drag: none;
 }
 
-.intro .content .text .buttons > * {
+.intro .content .text .buttons>* {
     outline: none;
     border: none;
-    border-radius: 10px;
+    border-radius: 5px;
     padding: 10px;
     margin: 0.5em;
     font-size: 0.5em;
@@ -68,11 +69,12 @@ body {
     vertical-align: middle;
 }
 
-.intro .content .text .buttons button {
+.intro .content .text .buttons a {
     background: var(--overlay0);
+    text-decoration: none
 }
 
-.intro .content .text .buttons button:hover {
+.intro .content .text .buttons a:hover {
     transform: scale(1.05);
     background: var(--blue0);
 }
@@ -87,6 +89,7 @@ body {
     gap: 2.5%;
     align-items: center;
     justify-content: center;
+    user-select: none;
 }
 
 .colors .swatch {
@@ -99,7 +102,7 @@ body {
 }
 
 .colors table {
-    border-radius: 10px;
+    border-radius: 5px;
     width: 45%;
     background: var(--surface0);
 
@@ -108,6 +111,47 @@ body {
         padding: 20px;
         font-size: 1.3em;
     }
+}
+
+/*
+ * PORTS
+ */
+
+ .ports {
+    width: 80%;
+ }
+
+.ports .ports-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ports .ports-container li {
+    display: block;
+    position: relative;
+    padding: 20px;
+    background: var(--surface0);
+    text-transform: capitalize;
+    border-radius: 5px;
+    font-size: 1.5em;
+}
+
+.ports-container li a {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+.ports .ports-container li ul {
+    display: flex;
+    font-size: 0.5em;
 }
 
 /*

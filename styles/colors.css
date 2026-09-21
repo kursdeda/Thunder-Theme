@@ -1,22 +1,22 @@
 :root {
-    --darkest: #0A0A15;
-    --mantle: #10101A;
-    --base: #15151A;
+    --darkest: #0a0a15;
+    --mantle: #10101a;
+    --base: #15151a;
 
     --surface0: #1a1a20;
     --surface1: #202025;
-    --surface2: #25252A;
+    --surface2: #25252a;
 
-    --overlay0: #2A2A35;
-    --overlay1: #30303A;
+    --overlay0: #2a2a35;
+    --overlay1: #30303a;
     --overlay2: #353540;
 
-    --subtext0: #C0C0E0;
-    --subtext1: #D0D0E0;
-    --text: #E5E5F0;
+    --subtext0: #c0c0e0;
+    --subtext1: #d0d0e0;
+    --text: #e5e5f0;
 
-    --blue0: #4A47ED;
-    --blue1: #5475F7;
+    --blue0: #4a47ed;
+    --blue1: #5475f7;
 
     --green0: #28a064;
     --green1: #3aa173;
