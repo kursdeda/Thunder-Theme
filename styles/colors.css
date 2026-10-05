@@ -15,12 +15,12 @@
     --subtext1: #d0d0e0;
     --text: #e5e5f0;
 
-    --blue0: #4a47ed;
-    --blue1: #5475f7;
-
-    --green0: #28a064;
-    --green1: #3aa173;
-
-    --red0: #af3e59;
-    --red1: #b5476f;
+    --red: #af3e59;
+    --orange: #af623e;
+    --yellow: #938c05;
+    --green: #28a064;
+    --cyan: #0895b5;
+    --blue: #4a47ed;
+    --purple: #723fc9;
+    --pink: #dc3e9d;
 }
