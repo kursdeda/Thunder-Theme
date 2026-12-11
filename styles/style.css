@@ -12,7 +12,7 @@
 
 body {
     background: linear-gradient(135deg, var(--base) 50%, var(--darkest));
-    color: var(--text);
+    color: var(--text-5);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -45,7 +45,7 @@ body {
     font-size: 2em;
 
     h2 {
-        color: var(--subtext0);
+        color: var(--text-3);
     }
 }
 
@@ -58,7 +58,7 @@ body {
 .intro .content .text .buttons>* {
     outline: none;
     border: none;
-    border-radius: 5px;
+    border-radius: 15px;
     padding: 10px;
     margin: 0.5em;
     font-size: 0.5em;
@@ -70,13 +70,13 @@ body {
 }
 
 .intro .content .text .buttons a {
-    background: var(--overlay0);
+    background: var(--overlay-0);
     text-decoration: none
 }
 
 .intro .content .text .buttons a:hover {
     transform: scale(1.05);
-    background: var(--blue0);
+    background: var(--blue-3);
 }
 
 /*
@@ -95,15 +95,15 @@ body {
     display: inline-block;
     width: 100%;
     height: 20px;
-    border: 1px solid var(--overlay0);
-    border-radius: 5px;
+    border: 1px solid var(--overlay-0);
+    border-radius: 7px;
     vertical-align: middle;
 }
 
 .colors table {
-    border-radius: 5px;
+    border-radius: 15px;
     width: 45%;
-    background: var(--surface0);
+    background: var(--surface-0);
 
     th,
     td {
@@ -134,14 +134,14 @@ body {
     display: block;
     position: relative;
     padding: 20px;
-    background: var(--surface0);
+    background: var(--surface-0);
     text-transform: capitalize;
-    border-radius: 5px;
+    border-radius: 15px;
     font-size: 1.5em;
 }
 
 .ports .ports-container li:hover {
-    background-color: var(--surface1);
+    background-color: var(--surface-1);
 }
 
 .ports-container li a {

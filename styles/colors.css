@@ -1,26 +1,75 @@
 :root {
-    --darkest: #0a0a15;
-    --mantle: #10101a;
+    --darkest: #0e0e13;
+    --mantle: #121217;
     --base: #15151a;
 
-    --surface0: #1a1a20;
-    --surface1: #202025;
-    --surface2: #25252a;
+    --surface-0: #18181e;
+    --surface-1: #1c1c23;
+    --surface-2: #202028;
+    --surface-3: #24242d;
+    --surface-4: #282832;
+    --surface-5: #2c2c37;
 
-    --overlay0: #2a2a35;
-    --overlay1: #30303a;
-    --overlay2: #353540;
+    --overlay-0: #30303c;
+    --overlay-1: #353542;
+    --overlay-2: #3a3a48;
+    --overlay-3: #40404e;
+    --overlay-4: #464654;
+    --overlay-5: #4c4c5a;
 
-    --subtext0: #c0c0e0;
-    --subtext1: #d0d0e0;
-    --text: #e5e5f0;
+    --text-0: #8a8aa8;
+    --text-1: #a0a0be;
+    --text-2: #b8b8d0;
+    --text-3: #cccee2;
+    --text-4: #dedef0;
+    --text-5: #f0f0fa;
 
-    --red: #af3e59;
-    --orange: #af623e;
-    --yellow: #938c05;
-    --green: #28a064;
-    --cyan: #0895b5;
-    --blue: #4a47ed;
-    --purple: #723fc9;
-    --pink: #dc3e9d;
+    --red-1: #f2a3b4;
+    --red-2: #e8798f;
+    --red-3: #d95a74;
+    --red-4: #c04560;
+    --red-5: #a33350;
+
+    --green-1: #a8ecc6;
+    --green-2: #6fdaa0;
+    --green-3: #3fc47e;
+    --green-4: #28a464;
+    --green-5: #1c7f4d;
+
+    --blue-1: #b3b2ff;
+    --blue-2: #8a88ff;
+    --blue-3: #6a67f5;
+    --blue-4: #504ee0;
+    --blue-5: #3b39b8;
+
+    --yellow-1: #f5ec8a;
+    --yellow-2: #e8da4f;
+    --yellow-3: #d1c21f;
+    --yellow-4: #a89a0d;
+    --yellow-5: #7d7208;
+
+    --purple-1: #d3b3ff;
+    --purple-2: #b48af5;
+    --purple-3: #9a63e8;
+    --purple-4: #7e48cf;
+    --purple-5: #6135a8;
+
+    --orange-1: #ffc9a0;
+    --orange-2: #ffa96e;
+    --orange-3: #f08a48;
+    --orange-4: #cd6f33;
+    --orange-5: #a35527;
+
+    --cyan-1: #a5ecf7;
+    --cyan-2: #63d9ec;
+    --cyan-3: #2bc0da;
+    --cyan-4: #1499b3;
+    --cyan-5: #0d748a;
+
+    --pink-1: #ffb3d9;
+    --pink-2: #ff8ac4;
+    --pink-3: #f564ac;
+    --pink-4: #d94a92;
+    --pink-5: #b03473;
+
 }
